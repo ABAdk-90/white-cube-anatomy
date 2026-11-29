@@ -11,12 +11,12 @@ if(cfg.heroVideoUrl&&typeof cfg.heroVideoUrl==='string'){
   video.addEventListener('error',()=>{video.hidden=true;poster.hidden=false;fallback.hidden=false;fallback.querySelector('small').textContent='Videoen kunne ikke indlæses. Kontrollér stien i site-config.js.';});
 }
 const galleryImages=[
- ['assets/images/mirror-lime.webp','WCA / NEON FRAMES'],
- ['assets/images/neon-foam.webp','WCA / ORGANIC'],
- ['assets/images/neon-ribbons.webp','WCA / MOTION'],
- ['assets/images/mirror-gold.webp','WCA / MOMENT'],
- ['assets/images/perspective-grid.webp','WCA / PERSPECTIVE'],
- ['assets/images/signal-circuit.webp','WCA / SIGNAL']
+ ['images/mirror-lime.webp','WCA / NEON FRAMES'],
+ ['images/neon-foam.webp','WCA / ORGANIC'],
+ ['images/neon-ribbons.webp','WCA / MOTION'],
+ ['images/mirror-gold.webp','WCA / MOMENT'],
+ ['images/perspective-grid.webp','WCA / PERSPECTIVE'],
+ ['images/signal-circuit.webp','WCA / SIGNAL']
 ];
 const galleryDialog=$('#galleryDialog'),galleryImg=$('#galleryDialogImg');
 document.querySelectorAll('[data-gallery]').forEach(button=>button.addEventListener('click',()=>{const idx=Number(button.dataset.gallery);const item=galleryImages[idx];if(!item)return;galleryImg.src=item[0];galleryImg.alt=button.querySelector('img')?.alt||'WCA-konceptvisual';$('#galleryDialogLabel').textContent=item[1];galleryDialog.showModal();}));
